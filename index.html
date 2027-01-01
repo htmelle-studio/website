@@ -9,7 +9,7 @@
     <meta property="og:description" content="Palette turns the color and style analysis you already have into an everyday shopping and wardrobe reference.">
     <meta property="og:url" content="https://htmellestudio.com">
     <meta property="og:type" content="website">
-    <link rel="icon" type="image/png" href="assets/palette-mark.png">
+    <link rel="icon" type="image/png" href="assets/htmelle-studio.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -29,8 +29,16 @@
       <symbol id="icon-user" viewBox="0 0 24 24">
         <path d="M20 21a8 8 0 0 0-16 0M12 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z"></path>
       </symbol>
-      <symbol id="icon-shirt" viewBox="0 0 24 24">
-        <path d="m16.5 3.5 5 3-3.5 5.5-2.5-1.2V21h-8V10.8L6 12 2.5 6.5l5-3c.8 2 2.4 3 4.5 3s3.7-1 4.5-3Z"></path>
+      <symbol id="icon-shirt" viewBox="0 0 512 512">
+        <path d="M314.56 48s-22.78 8-58.56 8-58.56-8-58.56-8a31.94 31.94 0 00-10.57 1.8L32 104l16.63 88 48.88 5.52a24 24 0 0121.29 24.58L112 464h288l-6.8-241.9a24 24 0 0121.29-24.58l48.88-5.52L480 104 325.13 49.8a31.94 31.94 0 00-10.57-1.8zM333.31 52.66a80 80 0 01-154.62 0"></path>
+      </symbol>
+      <symbol id="icon-star" viewBox="0 0 24 24">
+        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+      </symbol>
+      <symbol id="icon-menu" viewBox="0 0 24 24">
+        <line x1="3" y1="6" x2="21" y2="6"></line>
+        <line x1="3" y1="12" x2="21" y2="12"></line>
+        <line x1="3" y1="18" x2="21" y2="18"></line>
       </symbol>
     </svg>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -39,9 +47,8 @@
         <img src="assets/htmelle-studio.png" alt="">
         <span>HTMelle <span class="brand__studio">Studio</span></span>
       </a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
-        <span class="menu-toggle__label">Menu</span>
-        <span class="menu-toggle__icon" aria-hidden="true"><i></i><i></i></span>
+      <button class="menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="site-nav">
+        <svg class="icon" aria-hidden="true"><use href="#icon-menu"></use></svg>
       </button>
       <nav class="site-nav" id="site-nav" aria-label="Main navigation">
         <a href="#palette">Meet Palette</a>
@@ -56,13 +63,13 @@
         <div class="hero__copy">
           <p class="eyebrow"><span class="eyebrow__dot"></span> A female-owned creative studio</p>
           <h1>Already know your colors?<br><em>Take them with you.</em></h1>
-          <p class="hero__lede">Palette turns the color and style analysis you already have into an everyday reference—for the fitting room, your favorite details, and the closet you’re building.</p>
+          <p class="hero__lede">Palette turns the color and style analysis you already have into an everyday reference: for the fitting room, your favorite details, and the closet you’re building.</p>
           <div class="hero__actions">
             <a class="button button--primary" href="#palette">See how Palette works</a>
             <a class="text-link" href="mailto:htmellestudio@gmail.com">Get in touch</a>
           </div>
           <div class="hero__note">
-            <span class="hero__note-mark" aria-hidden="true">✳</span>
+            <span class="hero__note-mark" aria-hidden="true"><svg class="icon icon--star"><use href="#icon-star"></use></svg></span>
             <p>Your analysis, favorites, and wardrobe plan—together when you need them.</p>
           </div>
         </div>
@@ -78,7 +85,7 @@
                 <div class="phone-profile-top"><span class="app-kicker">PALETTE PROFILE</span><span class="app-icon-button"><svg class="icon" aria-hidden="true"><use href="#icon-edit"></use></svg></span></div>
                 <h2>Your style profile</h2>
                 <p>Summer · Soft, Cool, Muted, Smoky, Blended, Rose</p>
-                <span class="essence-pill">Ingenue Natural</span>
+                <span class="essence-pill">Natural Ingenue</span>
               </div>
               <div class="mini-wallet">
                 <div class="mini-wallet__heading"><strong>Seasonal Wallet</strong><span class="app-icon-button"><svg class="icon" aria-hidden="true"><use href="#icon-info"></use></svg></span></div>
@@ -90,7 +97,7 @@
                 <div class="mini-wallet__swatches mini-wallet__swatches--small" aria-hidden="true"><i style="--swatch:#f4f3ed"></i><i style="--swatch:#e6d3c8"></i><i style="--swatch:#b1a096"></i><i style="--swatch:#8b6d6b"></i></div>
                 <strong class="mini-wallet__label">Your seasonal palette</strong>
                 <div class="mini-wallet__swatches mini-wallet__swatches--small" aria-hidden="true"><i style="--swatch:#e8a7b8"></i><i style="--swatch:#c15383"></i><i style="--swatch:#5b7c99"></i><i style="--swatch:#5e4b7b"></i><i style="--swatch:#87ceeb"></i><i style="--swatch:#b2a4d4"></i></div>
-                <div class="mini-wallet__details"><div><strong>Best metal</strong><span>Silver</span></div><div><strong>Best denim</strong><span>Stone-washed blue</span></div></div>
+                <div class="mini-wallet__details"><div><strong>Best metal</strong><span>Silver · Rose gold</span></div><div><strong>Best denim</strong><span>Light and mid blue stone wash · Dusty chambray · Soft white</span></div></div>
               </div>
               <div class="app-tabbar">
                 <span class="app-tab app-tab--active"><svg class="icon" aria-hidden="true"><use href="#icon-user"></use></svg>Profile</span>
@@ -204,9 +211,9 @@
       <section class="manifesto" id="about">
         <div class="manifesto__layout">
           <div class="manifesto__copy">
-            <div class="manifesto__ornament" aria-hidden="true">✳</div>
+            <div class="manifesto__ornament" aria-hidden="true"><svg class="icon icon--star"><use href="#icon-star"></use></svg></div>
             <p class="eyebrow eyebrow--light">A note from the studio</p>
-            <h2>Style should make room<br>for <em>who you are.</em></h2>
+            <h2>Fashion should make room<br>for <em>who you are.</em></h2>
             <p class="manifesto__body">HTMelle Studio is a female-owned creative studio shaped by more than a decade of engineering at a Fortune 500 financial services company—and my transition into product management at the same company. I love turning complex problems into thoughtful, genuinely useful tools.</p>
             <p class="manifesto__body">After my own color analysis, I wanted an easier way to keep the results close. Palette brings together seasonal favorites, personal style details, and closet planning, so the insights you already have can come with you into everyday life.</p>
             <p class="manifesto__body">I’ve been married to the love of my life for over a decade, and together we’re raising two sweet kiddos under six. That full, joyful everyday life is part of why I believe style tools should feel useful, personal, and easy to reach for.</p>
@@ -214,12 +221,16 @@
           </div>
           <div class="manifesto__photos">
             <figure class="manifesto__photo manifesto__photo--portrait">
-              <img src="assets/studio-founder.jpeg" alt="HTMelle Studio founder outdoors" loading="lazy" decoding="async">
+              <img src="assets/studio-founder.jpeg" alt="HTMelle Studio founder outdoors in a blue sweater" loading="lazy" decoding="async">
               <figcaption>Founder · Photo © Lindsey Prescott Photography, 2024</figcaption>
             </figure>
             <figure class="manifesto__photo manifesto__photo--analysis">
               <img src="assets/studio-color-analysis.jpeg" alt="Color drapes during a personal color analysis" loading="lazy" decoding="async">
               <figcaption>The color analysis that sparked the idea</figcaption>
+            </figure>
+            <figure class="manifesto__photo manifesto__photo--family">
+              <img src="assets/studio-family.jpeg" alt="Our family holding hands in a circle outdoors, photographed from behind" loading="lazy" decoding="async">
+              <figcaption>My favorite people · Photo © Lindsey Prescott Photography, 2024</figcaption>
             </figure>
           </div>
         </div>
